@@ -1,11 +1,17 @@
 {
-    "name": "ksfraser/ksf_EmailManager_UI",
-    "description": "Standalone EmailManager_UI",
+    "name": "ksfraser/ksf_emailmanager_ui",
+    "description": "Standalone EmailManager_UI UI - includes UI, DB service, controller",
     "type": "project",
     "require": {
-        "ksfraser/ksf_topic": "*"
+        "ksfraser/database": "*",
+        "ksfraser/ksf_modulesdao": "*"
     },
     "require-dev": {
         "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ksf\\EmailManager_UI\\": "includes/"
+        }
     }
 }
